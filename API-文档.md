@@ -7,7 +7,7 @@
 
 API 遵从严格的 HTTP 动作并采用标准的 Http Status Code 作为响应状态， 建议采用 HTTP 状态码作为 Api 调用是否成功的标识,具体异常请通过错误码判断。  
 
-API 支持 HTTPS，在开发小程序时，请在小程序项目设置中勾选“不校验HTTPS证书”
+API 支持 HTTPS
 
 ## 期刊
 ### 获取最新一期
